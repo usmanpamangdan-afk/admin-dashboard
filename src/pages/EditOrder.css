@@ -1,0 +1,323 @@
+.edit-order-page {
+  min-height: 100vh;
+  padding: 35px 45px;
+  background: #f5f7fb;
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+.edit-order-header {
+  margin-bottom: 28px;
+}
+
+.edit-order-header h1 {
+  margin: 18px 0 6px;
+  font-size: 30px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.edit-order-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+
+/* =================================
+   BACK BUTTON
+================================= */
+
+.edit-back-button {
+  border: none;
+  background: transparent;
+  padding: 0;
+
+  color: #4f46e5;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.edit-back-button:hover {
+  color: #3730a3;
+}
+
+
+/* =================================
+   FORM CARD
+================================= */
+
+.edit-order-card {
+  max-width: 850px;
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 6px 25px
+    rgba(15, 23, 42, 0.06);
+}
+
+
+/* =================================
+   SECTIONS
+================================= */
+
+.edit-section {
+  margin-bottom: 28px;
+}
+
+.edit-section h2 {
+  margin: 0 0 15px;
+
+  font-size: 17px;
+  color: #1e293b;
+}
+
+
+/* =================================
+   LABEL
+================================= */
+
+.edit-section label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #475569;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+
+/* =================================
+   SELECT
+================================= */
+
+.edit-section select {
+  width: 100%;
+
+  padding: 12px 14px;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 9px;
+
+  background: white;
+
+  color: #334155;
+
+  font-size: 14px;
+
+  outline: none;
+
+  cursor: pointer;
+}
+
+.edit-section select:focus {
+  border-color: #6366f1;
+}
+
+
+/* =================================
+   READ ONLY CUSTOMER
+================================= */
+
+.readonly-field {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px;
+
+  background: #f8fafc;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 9px;
+}
+
+.readonly-field span {
+  color: #64748b;
+
+  font-size: 14px;
+}
+
+.readonly-field strong {
+  color: #334155;
+
+  font-size: 14px;
+}
+
+
+/* =================================
+   NO ADDRESS
+================================= */
+
+.no-addresses {
+  padding: 15px;
+
+  margin: 0;
+
+  background: #fff7ed;
+
+  border-radius: 9px;
+
+  color: #c2410c;
+
+  font-size: 14px;
+}
+
+
+/* =================================
+   ERROR
+================================= */
+
+.form-error {
+  margin-bottom: 20px;
+
+  padding: 12px 15px;
+
+  background: #fef2f2;
+
+  border: 1px solid #fecaca;
+
+  border-radius: 8px;
+
+  color: #dc2626;
+
+  font-size: 14px;
+}
+
+
+/* =================================
+   SUCCESS
+================================= */
+
+.form-success {
+  margin-bottom: 20px;
+
+  padding: 12px 15px;
+
+  background: #ecfdf5;
+
+  border: 1px solid #a7f3d0;
+
+  border-radius: 8px;
+
+  color: #059669;
+
+  font-size: 14px;
+}
+
+
+/* =================================
+   ACTION BUTTONS
+================================= */
+
+.edit-order-actions {
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 12px;
+
+  padding-top: 20px;
+
+  border-top: 1px solid #f1f5f9;
+}
+
+.cancel-edit-btn,
+.save-order-btn {
+  padding: 11px 20px;
+
+  border-radius: 9px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+
+/* CANCEL */
+
+.cancel-edit-btn {
+  border: 1px solid #e2e8f0;
+
+  background: white;
+
+  color: #475569;
+}
+
+.cancel-edit-btn:hover {
+  background: #f8fafc;
+}
+
+
+/* SAVE */
+
+.save-order-btn {
+  border: none;
+
+  background: #4f46e5;
+
+  color: white;
+}
+
+.save-order-btn:hover {
+  background: #4338ca;
+}
+
+.save-order-btn:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* =================================
+   LOADING
+================================= */
+
+.edit-order-loading {
+  min-height: 400px;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  color: #64748b;
+}
+
+
+/* =================================
+   PAGE ERROR
+================================= */
+
+.edit-order-error {
+  margin-top: 25px;
+
+  padding: 20px;
+
+  background: #fef2f2;
+
+  border: 1px solid #fecaca;
+
+  border-radius: 10px;
+
+  color: #dc2626;
+}

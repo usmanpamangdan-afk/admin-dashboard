@@ -1,0 +1,955 @@
+/* =========================================================
+   PENDING PAYMENTS PAGE
+========================================================= */
+
+.pending-payments-page {
+  min-height: 100vh;
+
+  padding: 30px 34px 50px;
+
+  background: #f7f8fa;
+
+  color: #111827;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.pending-payments-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  margin-bottom: 28px;
+}
+
+.pending-payments-breadcrumb {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  margin-bottom: 10px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  color: #9ca3af;
+}
+
+.pending-payments-breadcrumb span {
+  color: #d1d5db;
+}
+
+.pending-payments-header h1 {
+  margin: 0;
+
+  color: #111827;
+
+  font-size: 30px;
+  font-weight: 750;
+
+  letter-spacing: -0.8px;
+}
+
+.pending-payments-header p {
+  margin: 7px 0 0;
+
+  color: #6b7280;
+
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   REFRESH
+========================================================= */
+
+.pending-refresh-btn {
+  height: 42px;
+
+  padding: 0 16px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 9px;
+
+  color: #374151;
+
+  font-size: 13px;
+  font-weight: 650;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border 0.2s ease,
+    transform 0.2s ease;
+}
+
+.pending-refresh-btn:hover {
+  background: #f9fafb;
+
+  border-color: #d1d5db;
+
+  transform: translateY(-1px);
+}
+
+.pending-refresh-btn:disabled {
+  opacity: 0.65;
+
+  cursor: not-allowed;
+}
+
+.pending-refresh-spin {
+  animation: pendingSpin 0.8s linear infinite;
+}
+
+@keyframes pendingSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* =========================================================
+   STATISTICS
+========================================================= */
+
+.pending-payment-stats {
+  display: grid;
+
+  grid-template-columns:
+    1.35fr
+    repeat(3, 1fr);
+
+  gap: 14px;
+
+  margin-bottom: 25px;
+}
+
+.pending-stat-card {
+  min-height: 135px;
+
+  padding: 18px 19px;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #ffffff;
+
+  border: 1px solid #e7e9ee;
+
+  border-radius: 12px;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.pending-stat-card:hover {
+  transform: translateY(-2px);
+
+  border-color: #d9dde5;
+
+  box-shadow:
+    0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+
+/* Main amount card */
+
+.pending-stat-card.amount-card {
+  background: #111827;
+
+  border-color: #111827;
+
+  color: #ffffff;
+}
+
+.pending-stat-card.amount-card:hover {
+  box-shadow:
+    0 10px 28px rgba(17, 24, 39, 0.18);
+}
+
+
+/* =========================================================
+   STAT TOP
+========================================================= */
+
+.pending-stat-top {
+  display: flex;
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.pending-stat-top > span {
+  color: #6b7280;
+
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.amount-card .pending-stat-top > span {
+  color: #9ca3af;
+}
+
+
+/* =========================================================
+   STAT ICON
+========================================================= */
+
+.pending-stat-icon {
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 8px;
+
+  background: #f3f4f6;
+
+  color: #4b5563;
+}
+
+.amount-icon {
+  background: #1f2937;
+
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.upi-stat-icon {
+  background: #f3f4f6;
+
+  color: #374151;
+}
+
+.cod-stat-icon {
+  background: #f3f4f6;
+
+  color: #374151;
+}
+
+
+/* =========================================================
+   STAT VALUE
+========================================================= */
+
+.pending-stat-value {
+  margin-top: 15px;
+
+  font-size: 25px;
+
+  line-height: 1;
+
+  font-weight: 750;
+
+  letter-spacing: -0.6px;
+
+  color: #111827;
+}
+
+.amount-card .pending-stat-value {
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   STAT DESCRIPTION
+========================================================= */
+
+.pending-stat-description {
+  margin-top: auto;
+
+  padding-top: 10px;
+
+  color: #9ca3af;
+
+  font-size: 11px;
+}
+
+.amount-card .pending-stat-description {
+  color: #9ca3af;
+}
+
+
+/* =========================================================
+   MAIN PANEL
+========================================================= */
+
+.pending-payments-panel {
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 13px;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   PANEL HEADER
+========================================================= */
+
+.pending-panel-header {
+  padding: 22px 23px 18px;
+
+  display: flex;
+  align-items: center;
+
+  justify-content: space-between;
+
+  border-bottom: 1px solid #edf0f3;
+}
+
+.pending-panel-header h2 {
+  margin: 0;
+
+  color: #111827;
+
+  font-size: 17px;
+
+  font-weight: 750;
+
+  letter-spacing: -0.25px;
+}
+
+.pending-panel-header p {
+  margin: 5px 0 0;
+
+  color: #9ca3af;
+
+  font-size: 12px;
+}
+
+.pending-total-label {
+  padding: 7px 11px;
+
+  background: #f5f6f8;
+
+  border-radius: 7px;
+
+  color: #6b7280;
+
+  font-size: 11px;
+
+  font-weight: 650;
+}
+
+
+/* =========================================================
+   TOOLBAR
+========================================================= */
+
+.pending-toolbar {
+  padding: 15px 23px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  border-bottom: 1px solid #edf0f3;
+}
+
+.pending-search {
+  flex: 1;
+
+  max-width: 410px;
+
+  height: 40px;
+
+  padding: 0 12px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  background: #f8f9fb;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 8px;
+
+  color: #9ca3af;
+}
+
+.pending-search:focus-within {
+  background: #ffffff;
+
+  border-color: #cfd4dc;
+}
+
+.pending-search input {
+  width: 100%;
+
+  border: none;
+
+  outline: none;
+
+  background: transparent;
+
+  color: #111827;
+
+  font-size: 12px;
+}
+
+.pending-search input::placeholder {
+  color: #9ca3af;
+}
+
+.pending-select {
+  height: 40px;
+
+  padding: 0 30px 0 11px;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #4b5563;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  outline: none;
+
+  cursor: pointer;
+}
+
+.pending-select:focus {
+  border-color: #cfd4dc;
+}
+
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.pending-error {
+  margin: 15px 23px;
+
+  padding: 11px 13px;
+
+  background: #fef2f2;
+
+  border: 1px solid #fecaca;
+
+  border-radius: 8px;
+
+  color: #b91c1c;
+
+  font-size: 12px;
+
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.pending-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+}
+
+.pending-table {
+  width: 100%;
+
+  min-width: 950px;
+
+  border-collapse: collapse;
+}
+
+.pending-table thead {
+  background: #fafbfc;
+}
+
+.pending-table th {
+  height: 44px;
+
+  padding: 0 18px;
+
+  text-align: left;
+
+  color: #9ca3af;
+
+  font-size: 10px;
+
+  font-weight: 750;
+
+  letter-spacing: 0.6px;
+
+  border-bottom: 1px solid #edf0f3;
+
+  white-space: nowrap;
+}
+
+.pending-table td {
+  height: 70px;
+
+  padding: 0 18px;
+
+  color: #374151;
+
+  font-size: 12px;
+
+  border-bottom: 1px solid #f0f1f3;
+
+  white-space: nowrap;
+}
+
+.pending-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.pending-table tbody tr:hover {
+  background: #fafbfc;
+}
+
+.pending-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   PAYMENT
+========================================================= */
+
+.pending-payment-cell {
+  display: flex;
+
+  align-items: center;
+
+  gap: 11px;
+}
+
+.pending-card-icon {
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 8px;
+
+  background: #f3f4f6;
+
+  color: #374151;
+}
+
+.pending-payment-cell strong {
+  display: block;
+
+  color: #111827;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+.pending-payment-cell span {
+  display: block;
+
+  margin-top: 3px;
+
+  color: #9ca3af;
+
+  font-size: 10px;
+}
+
+
+/* =========================================================
+   CUSTOMER
+========================================================= */
+
+.pending-customer {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+.pending-avatar {
+  width: 32px;
+  height: 32px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #eef0f3;
+
+  color: #374151;
+
+  font-size: 11px;
+
+  font-weight: 750;
+}
+
+.pending-customer strong {
+  display: block;
+
+  max-width: 190px;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  color: #374151;
+
+  font-size: 12px;
+
+  font-weight: 600;
+}
+
+.pending-customer span {
+  display: block;
+
+  margin-top: 2px;
+
+  color: #9ca3af;
+
+  font-size: 10px;
+}
+
+
+/* =========================================================
+   ORDER
+========================================================= */
+
+.pending-order {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 3px;
+
+  border: none;
+
+  background: transparent;
+
+  color: #374151;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.pending-order:hover {
+  color: #111827;
+
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   METHOD
+========================================================= */
+
+.pending-method {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-width: 42px;
+
+  padding: 5px 8px;
+
+  border-radius: 6px;
+
+  font-size: 10px;
+
+  font-weight: 750;
+}
+
+.pending-method.upi {
+  background: #f3f4f6;
+
+  color: #374151;
+}
+
+.pending-method.cod {
+  background: #f8f8f8;
+
+  color: #6b7280;
+}
+
+
+/* =========================================================
+   AMOUNT
+========================================================= */
+
+.pending-amount {
+  color: #111827;
+
+  font-size: 12px;
+
+  font-weight: 750;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.pending-status {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  padding: 6px 9px;
+
+  background: #fff7ed;
+
+  color: #c2410c;
+
+  border-radius: 6px;
+
+  font-size: 10px;
+
+  font-weight: 700;
+}
+
+.pending-status-dot {
+  width: 5px;
+  height: 5px;
+
+  border-radius: 50%;
+
+  background: currentColor;
+}
+
+
+/* =========================================================
+   DATE
+========================================================= */
+
+.pending-date {
+  color: #6b7280;
+
+  font-size: 11px;
+}
+
+
+/* =========================================================
+   VIEW
+========================================================= */
+
+.pending-view-btn {
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  color: #6b7280;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border 0.2s ease;
+}
+
+.pending-view-btn:hover {
+  background: #f3f4f6;
+
+  border-color: #d1d5db;
+
+  color: #111827;
+}
+
+
+/* =========================================================
+   EMPTY
+========================================================= */
+
+.pending-empty {
+  padding: 70px 20px;
+
+  text-align: center;
+}
+
+.pending-empty-icon {
+  width: 52px;
+  height: 52px;
+
+  margin: 0 auto 14px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #f3f4f6;
+
+  color: #6b7280;
+}
+
+.pending-empty h3 {
+  margin: 0;
+
+  color: #374151;
+
+  font-size: 15px;
+
+  font-weight: 700;
+}
+
+.pending-empty p {
+  margin: 6px 0 0;
+
+  color: #9ca3af;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.pending-payments-loading {
+  min-height: 70vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  color: #6b7280;
+
+  font-size: 13px;
+}
+
+.pending-payments-loader {
+  width: 30px;
+  height: 30px;
+
+  border: 3px solid #e5e7eb;
+
+  border-top-color: #111827;
+
+  border-radius: 50%;
+
+  animation: pendingSpin 0.8s linear infinite;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1050px) {
+
+  .pending-payment-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pending-stat-card.amount-card {
+    grid-column: span 2;
+  }
+
+}
+
+
+@media (max-width: 800px) {
+
+  .pending-payments-page {
+    padding: 22px 18px 40px;
+  }
+
+  .pending-payments-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 18px;
+  }
+
+  .pending-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .pending-search {
+    max-width: none;
+
+    flex-basis: 100%;
+  }
+
+}
+
+
+@media (max-width: 520px) {
+
+  .pending-payment-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .pending-stat-card.amount-card {
+    grid-column: span 1;
+  }
+
+  .pending-panel-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 12px;
+  }
+
+}

@@ -1,0 +1,424 @@
+/* =====================================================
+   ADMIN LOGIN PAGE
+===================================================== */
+
+.admin-login-page {
+  min-height: 100vh;
+  width: 100%;
+
+  background: #f8fafc;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px;
+
+  box-sizing: border-box;
+}
+
+
+/* =====================================================
+   LOGIN CONTAINER
+===================================================== */
+
+.admin-login-container {
+  width: 100%;
+  max-width: 520px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+}
+
+
+/* =====================================================
+   BRAND
+===================================================== */
+
+.admin-login-brand {
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+
+  margin-bottom: 55px;
+
+  color: #111827;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  letter-spacing: 0.5px;
+}
+
+
+.admin-login-brand-icon {
+  width: 45px;
+  height: 45px;
+
+  border-radius: 12px;
+
+  background: #e8f0ff;
+
+  color: #2563eb;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* =====================================================
+   CONTENT
+===================================================== */
+
+.admin-login-content {
+  width: 100%;
+}
+
+
+/* =====================================================
+   HEADING
+===================================================== */
+
+.admin-login-heading {
+  margin-bottom: 38px;
+}
+
+
+.admin-login-eyebrow {
+  display: block;
+
+  margin-bottom: 14px;
+
+  color: #5797ff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+
+.admin-login-heading h1 {
+  margin: 0;
+
+  color: #111827;
+
+  font-size: 36px;
+  font-weight: 700;
+
+  line-height: 1.2;
+
+  letter-spacing: -0.8px;
+}
+
+
+.admin-login-heading p {
+  margin: 13px 0 0;
+
+  color: #64748b;
+
+  font-size: 15px;
+
+  line-height: 1.6;
+}
+
+
+/* =====================================================
+   FORM
+===================================================== */
+
+.admin-login-form {
+  width: 100%;
+}
+
+
+/* =====================================================
+   FIELD
+===================================================== */
+
+.admin-login-field {
+  margin-bottom: 25px;
+}
+
+
+.admin-login-field label {
+  display: block;
+
+  margin-bottom: 9px;
+
+  color: #1e293b;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+
+/* =====================================================
+   INPUT
+===================================================== */
+
+.admin-login-input-wrapper {
+  width: 100%;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+
+  background: #ffffff;
+
+  border: 1px solid #dbe2ea;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  box-sizing: border-box;
+
+  transition: all 0.2s ease;
+}
+
+
+.admin-login-input-wrapper:focus-within {
+  border-color: #5797ff;
+
+  box-shadow:
+    0 0 0 3px rgba(87, 151, 255, 0.12);
+}
+
+
+/* Icon */
+
+.admin-login-input-icon {
+  width: 50px;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #94a3b8;
+
+  flex-shrink: 0;
+}
+
+
+/* Input */
+
+.admin-login-input-wrapper input {
+  flex: 1;
+
+  height: 100%;
+
+  border: none;
+  outline: none;
+
+  padding: 0 12px 0 0;
+
+  background: transparent;
+
+  color: #111827;
+
+  font-family: inherit;
+
+  font-size: 15px;
+}
+
+
+.admin-login-input-wrapper input::placeholder {
+  color: #94a3b8;
+}
+
+
+/* =====================================================
+   PASSWORD TOGGLE
+===================================================== */
+
+.admin-password-toggle {
+  width: 55px;
+  height: 100%;
+
+  border: none;
+
+  background: transparent;
+
+  color: #94a3b8;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  flex-shrink: 0;
+}
+
+
+.admin-password-toggle:hover {
+  color: #2563eb;
+}
+
+
+/* =====================================================
+   ERROR
+===================================================== */
+
+.admin-login-error {
+  margin-bottom: 20px;
+
+  padding: 12px 14px;
+
+  border-radius: 9px;
+
+  background: #fef2f2;
+
+  border: 1px solid #fecaca;
+
+  color: #dc2626;
+
+  font-size: 13px;
+}
+
+
+/* =====================================================
+   LOGIN BUTTON
+===================================================== */
+
+.admin-login-submit {
+  width: 100%;
+  height: 58px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #2563eb;
+
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  font-family: inherit;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 20px rgba(37, 99, 235, 0.22);
+
+  transition: all 0.2s ease;
+}
+
+
+.admin-login-submit:hover:not(:disabled) {
+  background: #1d4ed8;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 10px 25px rgba(37, 99, 235, 0.28);
+}
+
+
+.admin-login-submit:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+
+.admin-login-submit:disabled {
+  opacity: 0.7;
+
+  cursor: not-allowed;
+}
+
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+.admin-login-loading {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+}
+
+
+.admin-login-spinner {
+  width: 17px;
+  height: 17px;
+
+  border: 2px solid rgba(255, 255, 255, 0.35);
+
+  border-top-color: #ffffff;
+
+  border-radius: 50%;
+
+  animation: adminLoginSpin 0.7s linear infinite;
+}
+
+
+@keyframes adminLoginSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* =====================================================
+   SECURE FOOTER
+===================================================== */
+
+.admin-login-secure {
+  margin-top: 27px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  color: #94a3b8;
+
+  font-size: 12px;
+}
+
+
+.admin-login-secure-dot {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #22c55e;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 600px) {
+
+  .admin-login-page {
+    padding: 25px;
+  }
+
+  .admin-login-brand {
+    margin-bottom: 40px;
+  }
+
+  .admin-login-heading h1 {
+    font-size: 30px;
+  }
+
+}

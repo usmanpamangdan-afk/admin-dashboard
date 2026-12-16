@@ -1,0 +1,474 @@
+/* =====================================
+   USERS PAGE
+===================================== */
+
+.users-page {
+  min-height: 100vh;
+  padding: 40px 45px;
+  background: #f5f7fb;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.users-header h1 {
+  margin: 0;
+  color: #172554;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.users-header p {
+  margin: 7px 0 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* =====================================
+   TOTAL USERS CARD
+===================================== */
+
+.users-count-card {
+  min-width: 120px;
+  padding: 14px 20px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.06);
+  text-align: center;
+}
+
+.users-count-card span {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.users-count-card strong {
+  color: #4f46e5;
+  font-size: 22px;
+}
+
+/* =====================================
+   TOOLBAR
+===================================== */
+
+.users-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.users-toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* =====================================
+   SEARCH
+===================================== */
+
+.users-search {
+  position: relative;
+  width: 360px;
+}
+
+.users-search input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 42px 13px 42px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: white;
+  outline: none;
+  color: #1e293b;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.users-search input:focus {
+  border-color: #4f46e5;
+  box-shadow:
+    0 0 0 3px rgba(79, 70, 229, 0.08);
+}
+
+.users-search input::placeholder {
+  color: #94a3b8;
+}
+
+.search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 15px;
+}
+
+.clear-search {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* =====================================
+   DOWNLOAD USERS BUTTON
+===================================== */
+
+.download-users-button {
+  height: 46px;
+  padding: 0 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #4f46e5;
+  color: white;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.download-users-button:hover {
+  background: #4338ca;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 6px 15px rgba(79, 70, 229, 0.20);
+}
+
+.download-users-button:active {
+  transform: translateY(0);
+}
+
+.download-users-button:disabled {
+  background: #a5b4fc;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.download-icon {
+  font-size: 18px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+/* =====================================
+   RESULTS COUNT
+===================================== */
+
+.results-count {
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* =====================================
+   USERS CARD
+===================================== */
+
+.users-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow:
+    0 6px 25px rgba(15, 23, 42, 0.06);
+}
+
+/* =====================================
+   TABLE
+===================================== */
+
+.users-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.users-table th {
+  padding: 16px 20px;
+  text-align: left;
+
+  background: #f8fafc;
+
+  border-bottom: 1px solid #e2e8f0;
+
+  color: #64748b;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.users-table td {
+  padding: 18px 20px;
+
+  border-bottom: 1px solid #f1f5f9;
+
+  color: #475569;
+
+  font-size: 14px;
+}
+
+.users-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.users-table tbody tr:hover {
+  background: #fafbff;
+}
+
+.users-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* =====================================
+   CUSTOMER
+===================================== */
+
+.customer-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.customer-avatar {
+  width: 38px;
+  height: 38px;
+
+  border-radius: 50%;
+
+  background: #eef2ff;
+  color: #4f46e5;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.customer-name {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.customer-name strong {
+  color: #1e293b;
+  font-size: 14px;
+}
+
+/* =====================================
+   ADMIN BADGE
+===================================== */
+
+.admin-badge {
+  width: fit-content;
+
+  padding: 3px 7px;
+
+  border-radius: 5px;
+
+  background: #ede9fe;
+  color: #6d28d9;
+
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* =====================================
+   EMAIL
+===================================== */
+
+.user-email {
+  color: #334155;
+}
+
+/* =====================================
+   JOINED DATE
+===================================== */
+
+.joined-date {
+  color: #64748b;
+}
+
+/* =====================================
+   ORDER COUNT
+===================================== */
+
+.order-count {
+  display: inline-flex;
+
+  justify-content: center;
+  align-items: center;
+
+  min-width: 32px;
+  height: 30px;
+
+  padding: 0 8px;
+
+  border-radius: 6px;
+
+  background: #f1f5f9;
+  color: #334155;
+
+  font-weight: 600;
+}
+
+/* =====================================
+   TOTAL SPENT
+===================================== */
+
+.total-spent {
+  color: #1e293b;
+}
+
+/* =====================================
+   STATUS
+===================================== */
+
+.user-status {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  padding: 6px 10px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.user-status.active {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.user-status.inactive {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: currentColor;
+}
+
+/* =====================================
+   LOADING
+===================================== */
+
+.users-loading {
+  min-height: 400px;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  color: #64748b;
+
+  font-size: 15px;
+}
+
+/* =====================================
+   ERROR
+===================================== */
+
+.users-error {
+  padding: 18px 20px;
+
+  border-radius: 10px;
+
+  background: #fef2f2;
+  color: #dc2626;
+
+  font-size: 14px;
+}
+
+/* =====================================
+   NO USERS
+===================================== */
+
+.no-users {
+  padding: 60px 20px !important;
+
+  text-align: center !important;
+}
+
+.no-users-content span {
+  font-size: 35px;
+}
+
+.no-users-content h3 {
+  margin: 12px 0 5px;
+
+  color: #334155;
+}
+
+.no-users-content p {
+  margin: 0;
+
+  color: #94a3b8;
+
+  font-size: 13px;
+}
+
+/* =====================================
+   CLICKABLE USER
+===================================== */
+
+.clickable-user {
+  color: #1e293b;
+
+  cursor: pointer;
+
+  transition: color 0.2s ease;
+}
+
+.clickable-user:hover {
+  color: #4f46e5;
+}
